@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projects>
+    <project>
+        <name>AI CHATBOT</name>
+        <image>../images/project-1.jpg</image>
+        <alt>Project 1- AI CHATBOT</alt>
+        <description>I developed an AI-powered chatbot that delivers intelligent, real-time conversations using natural language processing (NLP). Deployed on AWS, it features a responsive React-based interface styled with Tailwind CSS, a Node.js back-end with MongoDB for data persistence, and ML models built with PyTorch and TensorFlow. Docker ensures seamless deployment, while Postman streamlines API testing. This project showcases my ability to integrate machine learning with full-stack development for a scalable, user-friendly application.</description>
+        <features>
+            <feature>Real-time conversational abilities powered by custom-trained ML models.</feature>
+            <feature>Scalable cloud deployment with AWS for handling variable user loads.</feature>
+            <feature>Responsive and visually appealing UI built with React and Tailwind CSS.</feature>
+            <feature>Efficient data management with MongoDB for persistent storage.</feature>
+            <feature>Streamlined development pipeline using Docker and Postman for testing and deployment.</feature>
+        </features>
+        <tools>
+            <tool name="PyTorch" icon="../images/tools/pytorch.png"/>
+            <tool name="AWS" icon="../images/tools/aws.png"/>
+            <tool name="React" icon="../images/tools/react.png"/>
+            <tool name="Tailwind CSS" icon="../images/tools/tailwind.png"/>
+            <tool name="MongoDB" icon="../images/tools/mongodb.png"/>
+            <tool name="Postman" icon="../images/tools/postman.png"/>
+            <tool name="Docker" icon="../images/tools/docker.png"/>
+
+        </tools>
+    </project>
+    <project>
+        <name>Weather Prediction App</name>
+        <image>../images/project-2.jpg</image>
+        <alt>Project 2- Weather Prediction App</alt>
+        <description>built a weather prediction app that leverages machine learning to provide accurate, real-time forecasts. Powered by PyTorch and TensorFlow models trained on historical weather data, the app is deployed on AWS for scalability. The sleek React interface, styled with Tailwind CSS, offers an intuitive user experience, while Node.js and MongoDB manage data and user preferences. Docker ensures consistent deployment, and Postman optimizes API performance.</description>
+        <features>
+            <feature>Hourly and daily forecasts powered by ML models.</feature>
+            <feature>Scalable cloud deployment with AWS for handling variable user loads.</feature>
+            <feature>Minimalist, fast-loading UI with react js with tailwind.</feature>
+            <feature>Cloud-based data syncing via AWS.</feature>
+            <feature>User-saved locations stored in MongoDB.</feature>
+        </features>
+        <tools>
+            <tool name="TensorFlow" icon="../images/tools/tensorflow.png"/>
+            <tool name="AWS" icon="../images/tools/aws.png"/>
+            <tool name="HTML" icon="../images/tools/html.png"/>
+            <tool name="CSS" icon="../images/tools/css.png"/>
+            <tool name="Javascript" icon="../images/tools/js.png"/>
+            <tool name="NodeJs" icon="../images/tools/nodejs.png"/>
+            <tool name="MongoDB" icon="../images/tools/mongodb.png"/>
+            <tool name="Postman" icon="../images/tools/postman.png"/>
+        </tools>
+    </project>
+    <project>
+        <name>Brain Tumor Recognition App</name>
+        <image>../images/project-3.jpg</image>
+        <alt>Project 3- Brain Tumor Recognition App</alt>
+        <description>This brain tumor recognition app uses deep learning to analyze medical images and detect potential tumors with high accuracy. Built with PyTorch and TensorFlow for model training, it’s hosted on AWS for secure, scalable performance. The React front-end, styled with Tailwind CSS, provides an easy-to-use interface, while Node.js and MongoDB handle image data and results. Docker and Postman streamline deployment and API testing.</description>
+        <features>
+            <feature>High-accuracy tumor detection from uploaded scans.</feature>
+            <feature>Visual result overlays in the UI.</feature>
+            <feature>Secure AWS hosting for medical data.</feature>
+            <feature>Containerized deployment with Docker.</feature>
+        </features>
+        <tools>
+            <tool name="PyTorch" icon="../images/tools/pytorch.png"/>
+            <tool name="Pandas" icon="../images/tools/pandas.png"/>
+            <tool name="AWS" icon="../images/tools/aws.png"/>
+            <tool name="React" icon="../images/tools/react.png"/>
+            <tool name="Tailwind CSS" icon="../images/tools/tailwind.png"/>
+            <tool name="Docker" icon="../images/tools/docker.png"/>
+        </tools>
+    </project>
+    <project>
+        <name>AI Market Predictor</name>
+        <image>../images/project-4.jpg</image>
+        <alt>Project 4- AI Market Predictor</alt>
+        <description>I developed an AI market predictor that analyzes financial trends using TensorFlow models. Hosted on AWS, it uses a simple HTML, CSS, and JavaScript front-end for accessibility, with Node.js managing data feeds. Postman was used to test APIs, delivering reliable predictions to users.</description>
+        <features>
+            <feature>Daily market trend insights with ML analysis.</feature>
+            <feature>Simple, cross-browser-compatible UI with HTML CSS JS.</feature>
+            <feature>Real-time data fetching via Azure</feature>
+            <feature>Customizable watchlists for users.</feature>
+        </features>
+        <tools>
+            <tool name="HTML" icon="../images/tools/html.png"/>
+            <tool name="CSS" icon="../images/tools/css.png"/>
+            <tool name="Javascript" icon="../images/tools/js.png"/>
+            <tool name="Postman" icon="../images/tools/postman.png"/>
+            <tool name="TensorFlow" icon="../images/tools/tensorflow.png"/>
+            <tool name="AWS" icon="../images/tools/aws.png"/>
+        </tools>
+    </project>
+    <project>
+        <name>AI Calorie Counter</name>
+        <image>../images/project-5.jpg</image>
+        <alt>Project 5- AI Calorie Counter</alt>
+        <description>This AI calorie counter app estimates food calories using PyTorch for image recognition. Deployed on AWS, it features a React front-end with Tailwind CSS for a modern look. MongoDB stores user logs, and Docker simplifies deployment across platforms.</description>
+        <features>
+            <feature>Instant calorie estimates from food photos.</feature>
+            <feature>Progress tracking with graphical insights.</feature>
+            <feature>Sleek, mobile-friendly UI design.</feature>
+            <feature>Easy deployment with Docker.</feature>
+        </features>
+        <tools>
+            <tool name="PyTorch" icon="../images/tools/pytorch.png"/>
+            <tool name="Azure" icon="../images/tools/azure.png"/>
+            <tool name="React" icon="../images/tools/react.png"/>
+            <tool name="Tailwind CSS" icon="../images/tools/tailwind.png"/>
+            <tool name="MongoDb" icon="../images/tools/mongodb.png"/>
+            <tool name="Docker" icon="../images/tools/docker.png"/>
+        </tools>
+    </project>
+    <project>
+        <name>Image Search Engine</name>
+        <image>../images/project-6.jpg</image>
+        <alt>Project 6- Image Search Engine</alt>
+        <description>I built an image search engine that matches uploaded images to online results using Numpy and Pandas. Hosted on AWS, it uses React with Tailwind, with Node.js powering the backend. Postman ensures smooth API integration and hosted on azure services.</description>
+        <features>
+            <feature>Fast image matching with ML algorithms.</feature>
+            <feature>Thumbnail previews of search results.</feature>
+            <feature>Lightweight UI for quick loading.</feature>
+            <feature>Cloud-backed search scalability.</feature>
+        </features>
+        <tools>
+            <tool name="Numpy" icon="../images/tools/numpy.png"/>
+            <tool name="Panda" icon="../images/tools/pandas.png"/>
+            <tool name="React" icon="../images/tools/react.png"/>
+            <tool name="Tailwind CSS" icon="../images/tools/tailwind.png"/>
+            <tool name="NodeJs" icon="../images/tools/nodejs.png"/>
+            <tool name="Postman" icon="../images/tools/postman.png"/>
+            <tool name="Azure" icon="../images/tools/azure.png"/>
+        </tools>
+    </project>
+    <project>
+        <name>Ecommerce Website for Nike Shoes</name>
+        <image>../images/project-7.jpg</image>
+        <alt>Project 7- Ecommerce Website for Nike Shoes</alt>
+        <description>This e-commerce site for Nike shoes offers a seamless shopping experience with a React front-end styled with Tailwind CSS. Hosted on AWS, it uses Node.js and MongoDB for product and order management, with Docker ensuring consistent deployment.</description>
+        <features>
+            <feature>Product filtering by size, color, and price.</feature>
+            <feature>Secure checkout with real-time order updates.</feature>
+            <feature>Responsive design for all devices.</feature>
+            <feature>Inventory tracking with MongoDB.</feature>
+        </features>
+        <tools>
+            <tool name="HTML" icon="../images/tools/html.png"/>
+            <tool name="CSS" icon="../images/tools/css.png"/>
+            <tool name="Javascript" icon="../images/tools/js.png"/>
+            <tool name="NodeJs" icon="../images/tools/nodejs.png"/>
+            <tool name="MongoDb" icon="../images/tools/mongodb.png"/>
+            <tool name="AWS" icon="../images/tools/aws.png"/>
+        </tools>
+    </project>
+    <project>
+        <name>AI Todo App</name>
+        <image>../images/project-8.jpg</image>
+        <alt>Project 8- AI Todo App</alt>
+        <description>I created an AI to-do app that suggests task priorities using PyTorch models. Built with a simple HTML, CSS, and JavaScript front-end for ease of use, it’s hosted on AWS. Node.js handles task logic, and Postman refines the API workflow.</description>
+        <features>
+            <feature>AI-driven task sorting by urgency.</feature>
+            <feature>Drag-and-drop task organization.</feature>
+            <feature>Minimalist UI for quick access.</feature>
+            <feature>Cloud-synced tasks via AWS.</feature>
+        </features>
+        <tools>
+            <tool name="PyTorch" icon="../images/tools/pytorch.png"/>
+            <tool name="AWS" icon="../images/tools/aws.png"/>
+            <tool name="HTML" icon="../images/tools/html.png"/>
+            <tool name="CSS" icon="../images/tools/css.png"/>
+            <tool name="Javascript" icon="../images/tools/js.png"/>
+            <tool name="NodeJs" icon="../images/tools/nodejs.png"/>
+            <tool name="Postman" icon="../images/tools/postman.png"/>
+        </tools>
+    </project>
+</projects>
