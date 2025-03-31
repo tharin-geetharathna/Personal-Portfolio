@@ -1,0 +1,75 @@
+
+/* SKILLS PAGE */
+
+.skill-container{
+  padding-top: 2rem;
+  row-gap: 3.5rem;
+}
+
+.skill-title{
+  display: flex;
+  gap:1rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.skills,.skill-item,.skill-icon{
+  display: grid;
+}
+
+.skills{
+  grid-template-columns: repeat(3,1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+
+.skill-item {
+  justify-content: center;
+  text-align: center;
+}
+
+.skill-icon{
+  width: 80px;
+  height: 90px;
+  background-color: var(--container-color);
+  border-radius: 2rem;
+  margin-bottom: 1rem;
+  place-items:center;
+}
+
+.skill-icon img{
+  width: 60px;
+  
+}
+.skill-icon:hover img{
+  animation:bounce-skills .8s infinite
+}
+
+@keyframes bounce-skills{
+  0%{
+    transform :translate(0)
+  }
+
+  20%{
+    transform: translateY(-2px)
+  }
+  40%{
+    transform: translate(0)
+  }
+  60%{
+    transform: translateY(-2px)
+  }
+  80%{
+    transform:translate(0)
+  }
+}
+
+@media screen and (min-width:1150px){
+  .skill-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+  }
+}
