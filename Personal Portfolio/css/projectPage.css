@@ -1,0 +1,217 @@
+/* Project Page CSS */
+
+.section-title-2{
+  padding-top: .3rem;
+}
+
+.allproject-section{
+  padding-top:4rem;
+}
+
+.project-slider{
+  position: relative;
+  height: 1600px;
+}
+
+.projectAll-img{
+  width: 350px;
+  height: 250px;
+  justify-self: center;
+  margin-bottom:3rem;
+}
+
+.projectAll-img img{
+  border-radius: 1rem;
+  height: 100%;
+  width: 100%;
+  
+}
+.projectAll-item{
+  display:none;
+  position: absolute;
+  width: 100%;
+  top:0;
+  left: 0;
+  transition: opacity .5s;
+  opacity: 0;
+}
+
+.projectAll-item.active{
+  display:block;
+  opacity:1;
+}
+
+.project-view-btn{
+  display: block;
+  font-size: var(--font-h3);
+  justify-self:center;
+  padding:.7rem .9rem;
+  background-color:var(--black-color);
+  color: var(--white-color);
+  border-radius: 2rem;
+  transition:opacity .3s;
+  animation: appear .5s;
+  animation-timeline: view();
+  animation-range: entry 0% cover 10%;
+}
+
+.project-view-btn i{
+  margin-left: .5rem;
+}
+.project-view-btn:hover{
+  opacity: .8;
+}
+
+.next-btn{
+  position: absolute;
+  top:42%;
+  right:1%;
+  cursor: pointer;
+  transition: opacity .3s;
+  z-index: 10;
+}
+
+.prev-btn{
+    position: absolute;
+    top:42%;
+    left:1%;
+    cursor: pointer;
+    transition: opacity .3s;
+    z-index: 10;
+}
+
+.next-btn i,.prev-btn i{
+  font-size: var(--font-xl);
+  background-color: var(--black-color);
+  color: var(--white-color);
+  border-radius: 20%;
+}
+
+.next-btn:hover,.prev-btn:hover{
+  opacity:.8;
+}
+
+
+.projectAll-description{
+  position: relative;
+  justify-self: center;
+  background-color:var(--container-color);
+  padding:1rem;
+  border-radius: 2rem;
+  margin: 1rem .5rem;
+  max-width: 100%;
+  animation: appear 1s;
+  animation-timeline: view();
+  animation-range: entry 0% cover 20%;
+  
+  
+}
+
+.projectAll-name{
+  margin-bottom: 1rem;
+  font-size: var(--font-h1);
+  text-align: center;
+}
+
+.projectAll-tools{
+  text-align: center;
+}
+
+.projectAll-paragraph{
+  margin-bottom: 2rem;
+  font-size:var(--font-h3);
+
+}
+
+.projectAll-features-name{
+  justify-self: center;
+}
+.projectAll-features{
+  margin: 1.5rem auto;
+}
+
+.features-project{
+  margin-bottom: 1.5rem;
+  justify-self: center;
+}
+
+.tools-used{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1rem; 
+  background-color: rgb(255, 255, 255);
+  margin:1rem auto;
+  border-radius: 3rem;
+  border: 3px solid black;
+}
+
+.tools-used-item{
+  padding: 1rem;
+}
+
+.tool-img img{
+  width: 40px;
+}
+
+.tool-name{
+  color: var(--boththemeblack);
+}
+
+@media screen and (min-width:1150px){
+
+  .allproject-section{
+    margin-bottom: 10rem;
+  }
+
+  .project-slider{
+    width: 80%;
+    justify-self: center;
+    height: 1200px;
+  }
+
+  .projectAll-features{
+    margin: 1rem auto;
+  }
+
+  .projectAll-features-name{
+      justify-self: left;
+  }
+  
+  .features-project{
+    justify-self: left;
+    margin:2rem 4rem;
+  }
+
+  .tools-used{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+  }
+
+  .next-btn{
+    position: absolute;
+    top:54%;
+    right:20%;
+  }
+  
+  .prev-btn{
+      position: absolute;
+      top:54%;
+      left:20%;
+  }
+
+  .next-btn i,.prev-btn i{
+    font-size: var(--font-xl);
+  }
+
+  .projectAll-img{
+    width: 600px;
+    margin-bottom: 12rem;
+  }
+
+
+  .projectAll-img img{
+    width: 100%;
+    height: 400px;
+  }
+}
+
