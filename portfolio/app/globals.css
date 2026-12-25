@@ -217,6 +217,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .mobile-menu-links a:active { background: var(--card); }
 
 @media (max-width: 767px) {
+  .credential-link {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .credential-verify { max-width: 100%; }
   .header-grid { grid-template-columns: 1fr auto; gap: 0.65rem; }
   .main-navigation { display: none; }
   .mobile-navigation { display: block; }
